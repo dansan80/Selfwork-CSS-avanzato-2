@@ -1,0 +1,106 @@
+/* - Fissa la navbar in modo tale che quando l'utente scrolla la pagina, rimane fissata in alto;
+- Rendi tutto responsive sfruttanto le media query;
+- Aggiungi la seguente immagine al progetto. Dev'essere posizionata fissa in basso a destra dello schermo:
+  - questa icona non deve essere mai coperta da testo o altri elementi. Deve essere sempre in sovrimpressione;
+  - questa icona deve riportare l'utente in alto nella pagina web;
+OPZIONALE: crea un'animazione sull'immagine della freccettina che porta su. */
+
+h1 {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+article {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+h1 {
+    color: red;
+    background-color: black;
+}
+
+h1:hover{
+    background-color: blueviolet;
+}
+
+h2 {
+    color: blue;
+}
+
+
+nav img{
+    width: 200px;
+    
+}
+
+
+section img{
+    width: 300px;
+}
+
+footer{
+    color: aqua;
+    background-image: url(./vecteezy_background-junk-food-related-seamless-pattern-and-background_21428963.jpg);
+}
+
+
+/* - Fissa la navbar in modo tale che quando l'utente scrolla
+la pagina, rimane fissata in alto;*/
+.affianc {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  position: sticky;
+  top: 0px;
+}
+
+
+h2:hover {
+    border-bottom: 10px double rgb(200, 0, 200);
+}
+
+header, article, footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: start;
+    align-items: flex-start;
+}
+
+
+/*- Aggiungi la seguente immagine al progetto. Dev'essere posizionata fissa in basso a destra dello schermo:
+  - questa icona non deve essere mai coperta da testo o altri elementi. Deve essere sempre in sovrimpressione;
+  - questa icona deve riportare l'utente in alto nella pagina web;*/
+
+.up {
+  position: fixed;
+  bottom: 20px; 
+  right: 20px; 
+  z-index: 10;
+  width: 50px;
+  height: 50px;
+  animation-name: freccia;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+.up img {
+  width: 100%;
+  height: 100%;
+  background-color: white;
+}
+
+/*crea un'animazione sull'immagine della freccettina che porta su.*/
+@keyframes freccia{
+    0% {transform:rotateY(0deg));}
+    100% {transform: rotateY(360deg);}
+}
+
+
+/*- Rendi tutto responsive sfruttanto le media query;*/
+@media screen and (max-width: 980px){
+    .affianc {
+        background-color: white;
+        z-index: 9;
+    }
+}
